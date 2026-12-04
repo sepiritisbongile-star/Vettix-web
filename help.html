@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vettix | About / Help</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main-containers">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2 class="logo">Vettix</h2>
+
+            <nav>
+                <a href="index.html"><i class="home"></i> Home</a>
+                <a href="about.html"><i class="info"></i> About</a>
+                <a href="signin.html"><i class="user"></i> Sign In</a>
+                <a href="catalogue.html"><i class="large"></i> Catalogue</a>
+                <a href="mylist.html"><i class="bookmark"></i> My List</a>
+                <a href="help.html" class="active"><i class="question-circle"></i> About / Help</a>
+            </nav>
+
+            <button class="premium-btn" onclick="alert('Vettix Premium unlocks 4K streaming & offline downloads!')">
+                <i class="crown"></i> Get Premium
+            </button>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content">
+
+            <!-- Top Navigation -->
+            <header class="topbar">
+
+                <div class="search-box">
+                    <i class="search"></i>
+                    <input
+                        type="text"
+                        id="helpSearch"
+                        placeholder="Search help topics or FAQs..."
+                    >
+                </div>
+
+                <div class="profile-icon">
+                    <a href="signin.html">👤</a>
+                </div>
+
+            </header>
+
+            <!-- Help Hero -->
+            <section class="help-hero">
+                <h1>Help &amp; Support Center</h1>
+                <p>
+                    Need assistance navigating Vettix, managing your saved list,
+                    or finding specific movies and educational videos? We are here to help.
+                </p>
+            </section>
+
+            <!-- Quick Help Cards -->
+            <h2 class="section-title">Quick Help Topics</h2>
+            <section class="help-grid">
+
+                <div class="help-card">
+                    <h3>Browsing &amp; Search</h3>
+                    <p>
+                        Use the search bar or category filters in the Catalogue
+                        to explore movies, TV shows, education, and entertainment.
+                    </p>
+                </div>
+
+                <div class="help-card">
+                    <h3>Managing My List</h3>
+                    <p>
+                        Save videos you want to watch later and filter your
+                        saved collection anytime on the My List page.
+                    </p>
+                </div>
+
+                <div class="help-card">
+                    <h3>Account &amp; Premium</h3>
+                    <p>
+                        Sign in to access your profile preferences and learn about
+                        Vettix Premium features.
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- FAQ Accordion -->
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <section class="faq-container" id="faqList">
+
+                <div class="faq-item open">
+                    <button type="button" class="faq-question" aria-expanded="true">
+                        <span>How do I find videos by category?</span>
+                        <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        Go to the Catalogue page and select a category filter such as
+                        Education, Action Movies, TV Shows, or Entertainment to narrow down available titles.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>Where can I view videos I saved for later?</span>
+                        <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        Open My List from the sidebar navigation to view and search through
+                        all the videos you have saved.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>What is included with Vettix Premium?</span>
+                        <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        Vettix Premium is designed to offer higher-resolution playback,
+                        ad-free viewing, and offline download options.
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Contact Form -->
+            <section class="contact-box">
+                <h2 class="section-title">Contact Support</h2>
+                <p>Still need help? Send us a message and our team will get back to you.</p>
+
+                <form class="contact-form" id="helpContactForm">
+                    <input type="text" id="helpName" placeholder="Your Name" required>
+                    <input type="email" id="helpEmail" placeholder="Your Email Address" required>
+                    <textarea id="helpMessage" rows="4" placeholder="How can we help you?" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                    <p id="helpFormStatus"></p>
+                </form>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer">
+
+                <div class="footer-content">
+
+                    <h3>Vettix</h3>
+                    <p>
+                        Your destination for movies, education,
+                        television shows and entertainment.
+                    </p>
+
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About</a>
+                        <a href="signin.html">Sign In</a>
+                        <a href="catalogue.html">Catalogue</a>
+                        <a href="mylist.html">My List</a>
+                        <a href="help.html">About / Help</a>
+                    </div>
+
+                    <p class="copyright">
+                        &copy; 2026 Vettix. All Rights Reserved.
+                    </p>
+
+                </div>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.querySelectorAll('.faq-question').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                const item = btn.parentElement;
+                const isOpen = item.classList.toggle('open');
+                btn.setAttribute('aria-expanded', isOpen);
+                btn.lastElementChild.textContent = isOpen ? '−' : '+';
+            });
+        });
+
+        const helpForm = document.getElementById('helpContactForm');
+        const helpStatus = document.getElementById('helpFormStatus');
+        if (helpForm) {
+            helpForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                helpStatus.textContent = 'Thank you! Your support message has been submitted.';
+                helpForm.reset();
+            });
+        }
+    </script>
+
+</body>
+</html>

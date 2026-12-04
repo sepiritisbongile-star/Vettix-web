@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vettix | Sign In</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main-containers">
+        <aside class="sidebar">
+
+            <h2 class="logo">Vettix</h2>
+
+            <nav>
+                <a href="index.html"><i class="home"></i> Home</a>
+                <a href="about.html"><i class="info"></i> About</a>
+                <a href="signin.html" class="active"><i class="user"></i> Sign In</a>
+                <a href="catalogue.html"><i class="large"></i> Catalogue</a>
+                <a href="mylist.html"><i class="bookmark"></i> My List</a>
+                <a href="help.html"><i class="question-circle"></i> About / Help</a>
+            </nav>
+
+            <button class="premium-btn">
+                <i class="crown"></i> Get Premium
+            </button>
+
+        </aside>
+
+        <main class="content">
+            <header class="topbar">
+
+                <div class="search-box">
+                    <input
+                        type="text"
+                        placeholder="Search for movies, shows or videos..."
+                    >
+                </div>
+
+                <div class="profile-icon">
+                    <a href="signin.html">✍️</a>
+                </div>
+
+            </header>
+
+        
+            <section class="signin-section">
+
+                <div class="signin-container">
+
+                    <h1>Welcome Back!</h1>
+                    <p>Sign in to your Vettix account</p>
+
+                    <form id="signinForm">
+
+                        <div class="signin-input">
+                            <label for="email">Email Address</label>
+                            <input
+                                type="email"
+                                id="email"
+                                placeholder="Enter your email address"
+                                required
+                            >
+                        </div>
+
+                        <div class="signin-input">
+                            <label for="password">Password</label>
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="Enter your password"
+                                required
+                            >
+                        </div>
+
+                        <div class="remember-me">
+                            <label>
+                                <input type="checkbox" id="remember">
+                                Remember me
+                            </label>
+                            <a href="#">Forgot Password?</a>
+                        </div>
+
+                        <button type="submit" class="signin-btn">
+                            Sign In
+                        </button>
+
+                        <p id="signinMessage"></p>
+
+                    </form>
+
+                    <div class="signup-link">
+                        <p>
+                            Don't have an account?
+                            <a href="#">Create an account</a>
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <footer class="footer">
+
+                <div class="footer-content">
+
+                    <h3>Vettix</h3>
+                    <p>Your destination for movies, education,
+                        television shows and entertainment.
+                    </p>
+
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About</a>
+                        <a href="signin.html">Sign In</a>
+                        <a href="catalogue.html">Catalogue</a>
+                        <a href="mylist.html">My List</a>
+                        <a href="help.html">About / Help</a>
+                    </div>
+
+                    <p class="copyright">
+                        © 2026 Vettix. All Rights Reserved.
+                    </p>
+
+                </div>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="signin.js"></script>
+
+</body>
+</html>
